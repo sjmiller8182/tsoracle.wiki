@@ -10,4 +10,4 @@ Note: `tswge` was released under [GLP-2](https://www.gnu.org/licenses/old-licens
 
 \[1\] W. Woodward, tswge, 2016, available online: https://cran.r-project.org/web/packages/tswge/tswge.pdf
 
-\[2\] W. Woodward et. al. Time Series Analysis with R, 2nd ed., 2016.
+\[2\] W. Woodward et. al., Time Series Analysis with R, 2nd ed., 2016.
