@@ -3,6 +3,7 @@
 ## Primary Files
 
 * generate.py - simulation realizations from common signals (deterministic, ARUMA, noise)
+* fit.py - fit a model to a realization
 * forecast.py - forecast based on a given realization and model
 * factor.py - analysis of factors
 * plotting.py - plotting of realizations and 'true' functions
