@@ -26,5 +26,16 @@ generate will provide both an OO API and a functional API.
 
 ### OO API
 
+* Noise - Generator for noise
+* ARIMA - Generator for ARUMA (ARIMA with seasonality) class signals.
+* Linear - Generator for linearly deterministic signals.
+* Sinusoidal - Generator for sinusoidal deterministic signals.
+
 ### Functional
 
+* noise - Generate sequential noise from a random normal
+* linear - Generate linear signal plus noise.
+* sinusoidal - Generate sinusoidal signal plus noise.
+* arima_with_seasonality - Simulate a realization from an ARIMA with seasonality characteristic.
+* arima - Simulate a realization from an ARIMA characteristic.
+* arma - Simulate a realization from an ARMA characteristic.
