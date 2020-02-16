@@ -1,1 +1,13 @@
 # Time Series Oracle (tsoracle)
+
+## Purpose and Inspiration
+
+I used an R package called [`tswge`](https://cran.r-project.org/web/packages/tswge/tswge.pdf) while taking Time Series (MS6373). I found the general structure of the API pleasant and the functionality very useful! Inspired by this package, I plan to make a python package with similar functionality.
+
+Note: `tswge` was released under [GLP-2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html).
+
+## References
+
+\[1\] W. Woodward, tswge, 2016, available online: https://cran.r-project.org/web/packages/tswge/tswge.pdf
+
+\[2\] W. Woodward et. al. Time Series Analysis with R, 2nd ed., 2016.
