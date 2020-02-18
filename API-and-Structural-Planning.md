@@ -39,3 +39,13 @@ generate will provide both an OO API and a functional API.
 * arima_with_seasonality - Simulate a realization from an ARIMA with seasonality characteristic.
 * arima - Simulate a realization from an ARIMA characteristic.
 * arma - Simulate a realization from an ARMA characteristic.
+
+## factor
+
+factor will just work with TS factors
+
+* multiply - multiply together polynomials
+* table - create a factor table given polynomial
+* poly_to_string - convert polynomial to full string representation
+* roots_in_Unit_circle - check if any roots of a polynomial are in the unit circle
+* TSPolynomial - container for a polynomial
