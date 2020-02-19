@@ -10,6 +10,11 @@ This package will be released under the [MIT licence](https://opensource.org/lic
 
 Note: `tswge` was released under [GLP-2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html).
 
+## Contributing
+
+Contributions are welcome!
+Check out the page on contributing.
+
 ## References
 
 \[1\] W. Woodward, tswge, 2016, available online: https://cran.r-project.org/web/packages/tswge/tswge.pdf
