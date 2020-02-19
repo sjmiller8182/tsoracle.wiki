@@ -1,4 +1,6 @@
-In general, follow the [PEP8](https://www.python.org/dev/peps/pep-0008/) coding guidelines.\
+Uniform coding style helps ease code ownership among multiple developers.
+
+In general, follow the [PEP8](https://www.python.org/dev/peps/pep-0008/) coding guidelines.
 
 In addition to PEP8, follow the additional guidelines:
 
