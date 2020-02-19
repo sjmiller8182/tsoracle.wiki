@@ -13,7 +13,7 @@ Note: `tswge` was released under [GLP-2](https://www.gnu.org/licenses/old-licens
 ## Contributing
 
 Contributions are welcome!
-Check out the page on contributing.
+Check out the page on [contributing](./Contributing).
 
 ## References
 
